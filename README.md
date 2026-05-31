@@ -11,6 +11,8 @@ Static HTML and CSS layouts covering selectors, spacing, Flexbox, Grid, and simp
 
 </div>
 
+> Maintenance status: archived learning reference. This repository is kept public as a record of layout practice, but it is not part of the active DevOps portfolio.
+
 ## Catalog
 
 | Folder | Focus | Count |
